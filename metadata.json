@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Lumière Noël: Gesture Tree",
+  "description": "A cinematic, gesture-controlled 3D Christmas tree experience. Use your hand to assemble or scatter the tree, and upload memories to float among the golden ornaments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
